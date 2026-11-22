@@ -4686,7 +4686,9 @@ const DRILLS = [
 // basketball-bund.net ("Beste Werfer", "Beste 3er-Werfer", "Beste Freiwerfer",
 // stand 08.11.2026); matchday 5 (TSG Wiesloch 3, 08.11.) comes from the box
 // score the team supplied, because the league had not entered the individual
-// stats yet. `scorers` are the players who have played and scored this season,
+// stats yet. Matchday 7 (SG Heidelberg/Kirchheim 3, 21.11., 43:45) comes from
+// the official game report (running score: points, threes and free throws per
+// player; the 20:0 forfeit win on matchday 6 has no player stats). `scorers` are the players who have played and scored this season,
 // ranked by points (ties: by average, then name). The league withholds one
 // player's name in its lists — Ishak Haïne, confirmed by the team; he is the
 // unnamed "Player" #11 in the box score. `members` are the rest of the squad,
@@ -4696,29 +4698,29 @@ const PLAYER_STATS = {
   season: "2026/2027",
   league: "BBW1 Kreisliga B1 Männer (Senioren Rhein/Neckar)",
   team: "KuSG Leimen 3",
-  standDate: "2026-11-08",
+  standDate: "2026-11-22",
   source: "https://www.basketball-bund.net/statistik.do?reqCode=statBesteWerfer&liga_id=52666",
   scorers: [
-    { rank: 1, lastName: "Baglaroglu", firstName: "Faruk", points: 22, games: 2, average: 11.0, threes: 3, threesAverage: 1.5, ftMade: 1, ftAttempted: 3 },
-    { rank: 2, lastName: "Köhler", firstName: "Jannik", points: 19, games: 1, average: 19.0, threes: 5, threesAverage: 5.0, ftMade: 0, ftAttempted: 2 },
-    { rank: 3, lastName: "Haïne", firstName: "Ishak", points: 17, games: 2, average: 8.5, threes: 1, threesAverage: 0.5, ftMade: 0, ftAttempted: 2, newcomer: true },
-    { rank: 4, lastName: "Neureither", firstName: "Lasse", points: 16, games: 2, average: 8.0, threes: 1, threesAverage: 0.5, ftMade: 3, ftAttempted: 5 },
-    { rank: 5, lastName: "Blättel", firstName: "Oliver", points: 12, games: 2, average: 6.0, threes: 0, threesAverage: 0.0, ftMade: 0, ftAttempted: 0 },
-    { rank: 6, lastName: "Kühnau", firstName: "René", points: 9, games: 2, average: 4.5, threes: 0, threesAverage: 0.0, ftMade: 1, ftAttempted: 4 },
-    { rank: 7, lastName: "Velarde", firstName: "James Andrew", points: 8, games: 1, average: 8.0, threes: 2, threesAverage: 2.0, ftMade: 0, ftAttempted: 0 },
-    { rank: 8, lastName: "Merten", firstName: "Thomas", points: 8, games: 2, average: 4.0, threes: 1, threesAverage: 0.5, ftMade: 1, ftAttempted: 2 },
-    { rank: 9, lastName: "Balog", firstName: "Zoltan", points: 8, games: 2, average: 4.0, threes: 2, threesAverage: 1.0, ftMade: 0, ftAttempted: 0 },
-    { rank: 10, lastName: "Balog", firstName: "Adam", points: 2, games: 2, average: 1.0, threes: 0, threesAverage: 0.0, ftMade: 0, ftAttempted: 0 },
+    { rank: 1, lastName: "Baglaroglu", firstName: "Faruk", points: 25, games: 3, average: 8.3, threes: 3, threesAverage: 1.0, ftMade: 2, ftAttempted: 5 },
+    { rank: 2, lastName: "Haïne", firstName: "Ishak", points: 25, games: 3, average: 8.3, threes: 1, threesAverage: 0.3, ftMade: 2, ftAttempted: 8, newcomer: true },
+    { rank: 3, lastName: "Neureither", firstName: "Lasse", points: 21, games: 3, average: 7.0, threes: 2, threesAverage: 0.7, ftMade: 5, ftAttempted: 9 },
+    { rank: 4, lastName: "Köhler", firstName: "Jannik", points: 19, games: 1, average: 19.0, threes: 5, threesAverage: 5.0, ftMade: 0, ftAttempted: 2 },
+    { rank: 5, lastName: "Blättel", firstName: "Oliver", points: 18, games: 3, average: 6.0, threes: 0, threesAverage: 0.0, ftMade: 0, ftAttempted: 0 },
+    { rank: 6, lastName: "Rupp", firstName: "Benjamin", points: 12, games: 1, average: 12.0, threes: 0, threesAverage: 0.0, ftMade: 0, ftAttempted: 6, newcomer: true },
+    { rank: 7, lastName: "Kühnau", firstName: "René", points: 11, games: 3, average: 3.7, threes: 0, threesAverage: 0.0, ftMade: 1, ftAttempted: 6 },
+    { rank: 8, lastName: "Velarde", firstName: "James Andrew", points: 8, games: 1, average: 8.0, threes: 2, threesAverage: 2.0, ftMade: 0, ftAttempted: 0 },
+    { rank: 9, lastName: "Merten", firstName: "Thomas", points: 8, games: 2, average: 4.0, threes: 1, threesAverage: 0.5, ftMade: 1, ftAttempted: 2 },
+    { rank: 10, lastName: "Balog", firstName: "Zoltan", points: 8, games: 2, average: 4.0, threes: 2, threesAverage: 1.0, ftMade: 0, ftAttempted: 0 },
+    { rank: 11, lastName: "Tshiang", firstName: "Luciano", points: 7, games: 1, average: 7.0, threes: 1, threesAverage: 1.0, ftMade: 0, ftAttempted: 0 },
+    { rank: 12, lastName: "Balog", firstName: "Adam", points: 2, games: 3, average: 0.7, threes: 0, threesAverage: 0.0, ftMade: 0, ftAttempted: 0 },
   ],
   members: [
     { lastName: "Hauck", firstName: "Axel" },
     { lastName: "Rieger", firstName: "Lukas" },
-    { lastName: "Tshiang", firstName: "Luciano" },
     { lastName: "Efimov", firstName: "Elijas", newcomer: true },
     { lastName: "Großmann", firstName: "Rafael", newcomer: true },
     { lastName: "Noman", firstName: "Danyel", newcomer: true },
     { lastName: "Petrovskiy", firstName: "Stanislav", newcomer: true },
-    { lastName: "Rupp", firstName: "Benjamin", newcomer: true },
     { lastName: "Schmidt", firstName: "Constantin", newcomer: true },
   ],
 };
