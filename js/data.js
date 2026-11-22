@@ -827,6 +827,68 @@ const TRAINING_PLANS = [
       },
     ],
   },
+  {
+    id: "week12-rot-start-zone",
+    title: "Session 25 — Rot Start Drill, Free Throws, 7 Position Shooting, Rot & Wave vs. Zone",
+    date: "2026-11-23",
+    time: "18:30",
+    location: "Fritz-Zugck-Halle, Leimen",
+    category: "Offense",
+    duration: "90 min",
+    objective: "Emphasis on the set plays against zone, free throw shooting under pressure and shooting. Open with the standard offensive system walk-through, then warm up with the Rot Start Drill and stretching. The main part is free throw conditioning and 7 position shooting, and the rest of the session goes to practicing the two systems against a zone defense, Rot and Wave, under game conditions.",
+    walkthrough: { name: "Offensive System Walk-Through", time: "10 min", desc: "Low intensity, no conditioning focus. Review basic spacing, player positions, first option/first action, key cuts and screens, and transition into the half-court offense. 2–3 repetitions each side without defense." },
+    warmup: "10 min Rot Start Drill — three players start in the initial position of Rot on the right side: 1 in the slot with the ball, 2 at 45° and 3 at the high post. 1 passes to 2 and runs to the low post, 2 passes to 3, and 3 passes to 1 with a bounce pass (the high-low pass), and 1 finishes close to the rim. Then rotate: 1 goes to 3's spot, 3 to 2's spot, and 2 to 1's spot. About 5 minutes on the right side and 5 on the left. Then 5 min individual stretching to close out the warm-up. Full breakdown and video: <a class=\"btn-link\" href=\"drill.html?id=rot-start\">Rot Start Drill →</a>",
+    drills: [
+      {
+        name: "Free Throw Conditioning",
+        time: "15 min",
+        drillRef: "free-throw-conditioning",
+        desc: "Two groups, one per basket, queued from the baseline to the free-throw line. Each shooter takes 2 free throws, then sprints a baseline-to-baseline suicide once per miss (up to 3 for missing both) while the line keeps moving. 5 rounds, sprinting emphasized over jogging.",
+      },
+      {
+        name: "7 Position Shooting",
+        time: "15 min",
+        drillRef: "seven-position-shooting",
+        desc: "Two teams shoot at the same basket, each needing 20 points from each of 7 spots (mid-range baseline, 45° and elbow on both sides, plus one free three-point spot). Made shot 2 points, put-back before the ball touches the floor 1 point, rebound-and-put-back after a make 3 points. Teams swap sides after every set.",
+      },
+      {
+        name: "5-on-5 vs. Zone — Rot and Wave, Game Conditions",
+        time: "35 min",
+        desc: "5-on-5 against a zone defense under game conditions, practicing the two set plays against zone — <a class=\"btn-link\" href=\"play.html?id=rot-vs-zone\">Rot (vs. Zone) →</a> <a class=\"btn-link\" href=\"play.html?id=wave-vs-zone\">Wave (vs. 2-3 Zone) →</a>. Keep score, play at game speed and with game intensity, and run Rot and Wave in every half-court possession.",
+      },
+    ],
+  },
+  {
+    id: "week12-oregon-run-and-gun-zone",
+    title: "Session 26 — Oregon Drill, 5×2 Free Throws, Run and Gun, Rot & Wave vs. Zone",
+    date: "2026-11-25",
+    time: "18:30",
+    location: "Fritz-Zugck-Halle, Leimen",
+    category: "Offense",
+    duration: "90 min",
+    objective: "Emphasis on the set plays against zone, free throw shooting under pressure and shooting. Open with the standard offensive system walk-through, then warm up with the Oregon Drill and stretching. The main part is the 5×2 free throw challenge and Run and Gun, and the rest of the session goes to practicing the two systems against a zone defense, Rot and Wave, under game conditions.",
+    walkthrough: { name: "Offensive System Walk-Through", time: "10 min", desc: "Low intensity, no conditioning focus. Review basic spacing, player positions, first option/first action, key cuts and screens, and transition into the half-court offense. 2–3 repetitions each side without defense." },
+    warmup: "10 min Oregon Drill — continuous 3-player zigzag passing relay around the half-court perimeter (baseline, sideline, half-court line, sideline), finishing with a feed to a cutter for the layup. Every pass is immediately followed by a run. Run it in both directions, and keep going until the team makes 1.5× as many layups in a row as there are players. Then 5 min individual stretching to close out the warm-up. Full breakdown and video: <a class=\"btn-link\" href=\"drill.html?id=oregon-drill\">Oregon Drill →</a>",
+    drills: [
+      {
+        name: "5×2 Free Throw Challenge",
+        time: "10 min",
+        drillRef: "five-by-two-free-throws",
+        desc: "Split into two groups, one at each basket, shooting at the same time — within each group, players rotate 2 free throws each until everyone has taken 5 trips (10 attempts each). Anyone with fewer than 5 makes runs a suicide.",
+      },
+      {
+        name: "Run and Gun",
+        time: "20 min",
+        drillRef: "run-and-gun",
+        desc: "Three players with two balls run the full court: each runner catches inside the three-point line, shoots a jump shot without dribbling, rebounds his own shot and takes the passer's place, while the passer runs to the other end. Run it in the right, middle and left lane until the team has made 10 shots in each lane (7 if there are more than 3 teams); several teams can go at once, rotating counterclockwise.",
+      },
+      {
+        name: "5-on-5 vs. Zone — Rot and Wave, Game Conditions",
+        time: "35 min",
+        desc: "5-on-5 against a zone defense under game conditions, practicing the two set plays against zone — <a class=\"btn-link\" href=\"play.html?id=rot-vs-zone\">Rot (vs. Zone) →</a> <a class=\"btn-link\" href=\"play.html?id=wave-vs-zone\">Wave (vs. 2-3 Zone) →</a>. Keep score, play at game speed and with game intensity, and run Rot and Wave in every half-court possession.",
+      },
+    ],
+  },
 ];
 
 // Full-season league fixture list, finalized (as of 15.09.2026) and sourced
