@@ -840,8 +840,8 @@ const TRAINING_PLANS = [
 const GAME_SCHEDULE = [
   { matchday: 3, date: "2026-10-10", time: "16:00", home: false, opponent: "SV 98/07 Seckenheim", venue: "Richard-Möll-Halle", result: { us: 68, them: 50 } },
   { matchday: 5, date: "2026-11-08", time: "14:00", home: false, opponent: "TSG Wiesloch 3", venue: "Helmut-Will-Halle", result: { us: 53, them: 88 } },
-  { matchday: 6, date: "2026-11-14", time: "18:00", home: true, opponent: "TV Sinsheim 3 / TSV Baden Östringen", venue: "Sportpark Leimen", cancelled: true },
-  { matchday: 7, date: "2026-11-21", time: "20:00", home: false, opponent: "SG Heidelberg/Kirchheim 3", venue: "Sportzentrum Süd - Neue Halle" },
+  { matchday: 6, date: "2026-11-14", time: "18:00", home: true, opponent: "TV Sinsheim 3 / TSV Baden Östringen", venue: "Sportpark Leimen", result: { us: 20, them: 0 } },
+  { matchday: 7, date: "2026-11-21", time: "20:00", home: false, opponent: "SG Heidelberg/Kirchheim 3", venue: "Sportzentrum Süd - Neue Halle", result: { us: 43, them: 45 } },
   { matchday: 8, date: "2026-11-28", time: "18:00", home: true, opponent: "BAC Hockenheim 2", venue: "Sportpark Leimen" },
   { matchday: 12, date: "2027-01-30", time: "18:00", home: true, opponent: "SV 98/07 Seckenheim", venue: "Sportpark Leimen" },
   { matchday: 14, date: "2027-02-28", time: "17:00", home: true, opponent: "TSG Wiesloch 3", venue: "Sportpark Leimen" },
@@ -4727,14 +4727,14 @@ const PLAYER_STATS = {
 // basketball-bund.net. `us: true` highlights KuSG Leimen 3.
 const LEAGUE_TABLE = {
   league: "BBW1 Kreisliga B1 Männer (Senioren Rhein/Neckar)",
-  standDate: "2026-11-09",
+  standDate: "2026-11-22",
   source: "https://www.basketball-bund.net/index.jsp?Action=102&liga_id=52666",
   rows: [
-    { rank: 1, team: "TSG Wiesloch 3", games: 2, wins: 2, losses: 0, points: 4, scored: 166, conceded: 103, diff: 63 },
-    { rank: 2, team: "SG Heidelberg/Kirchheim 3", games: 3, wins: 2, losses: 1, points: 4, scored: 200, conceded: 116, diff: 84 },
+    { rank: 1, team: "SG Heidelberg/Kirchheim 3", games: 4, wins: 3, losses: 1, points: 6, scored: 245, conceded: 159, diff: 86 },
+    { rank: 2, team: "TSG Wiesloch 3", games: 2, wins: 2, losses: 0, points: 4, scored: 166, conceded: 103, diff: 63 },
     { rank: 3, team: "BAC Hockenheim 2", games: 4, wins: 2, losses: 2, points: 4, scored: 253, conceded: 220, diff: 33 },
-    { rank: 4, team: "KuSG Leimen 3", games: 2, wins: 1, losses: 1, points: 2, scored: 121, conceded: 138, diff: -17, us: true },
+    { rank: 4, team: "KuSG Leimen 3", games: 4, wins: 2, losses: 2, points: 4, scored: 184, conceded: 183, diff: 1, us: true },
     { rank: 5, team: "SV 98/07 Seckenheim", games: 3, wins: 1, losses: 2, points: 2, scored: 150, conceded: 207, diff: -57 },
-    { rank: 6, team: "TV Sinsheim 3 / TSV Baden Östringen", games: 2, wins: 0, losses: 2, points: 0, scored: 65, conceded: 171, diff: -106 },
+    { rank: 6, team: "TV Sinsheim 3 / TSV Baden Östringen", games: 3, wins: 0, losses: 3, points: -1, scored: 65, conceded: 191, diff: -126 },
   ],
 };
