@@ -852,9 +852,14 @@ const TRAINING_PLANS = [
         desc: "Two teams shoot at the same basket, each needing 20 points from each of 7 spots (mid-range baseline, 45° and elbow on both sides, plus one free three-point spot). Made shot 2 points, put-back before the ball touches the floor 1 point, rebound-and-put-back after a make 3 points. Teams swap sides after every set.",
       },
       {
+        name: "5-on-5 vs. Zone — First Game to 7, No Dribbling",
+        time: "~10 min",
+        desc: "5-on-5 against a zone defense under game conditions, practicing the two set plays against zone — <a class=\"btn-link\" href=\"play.html?id=rot-vs-zone\">Rot (vs. Zone) →</a> <a class=\"btn-link\" href=\"play.html?id=wave-vs-zone\">Wave (vs. 2-3 Zone) →</a>. The first game is played to 7 points with no dribbling allowed — the ball moves by passing only.",
+      },
+      {
         name: "5-on-5 vs. Zone — Rot and Wave, Game Conditions",
-        time: "35 min",
-        desc: "5-on-5 against a zone defense under game conditions, practicing the two set plays against zone — <a class=\"btn-link\" href=\"play.html?id=rot-vs-zone\">Rot (vs. Zone) →</a> <a class=\"btn-link\" href=\"play.html?id=wave-vs-zone\">Wave (vs. 2-3 Zone) →</a>. Keep score, play at game speed and with game intensity, and run Rot and Wave in every half-court possession.",
+        time: "~25 min",
+        desc: "The remaining games, again against a zone defense, under game conditions: keep score, play at game speed and with game intensity, and run Rot and Wave in every half-court possession.",
       },
     ],
   },
@@ -883,9 +888,14 @@ const TRAINING_PLANS = [
         desc: "Three players with two balls run the full court: each runner catches inside the three-point line, shoots a jump shot without dribbling, rebounds his own shot and takes the passer's place, while the passer runs to the other end. Run it in the right, middle and left lane until the team has made 10 shots in each lane (7 if there are more than 3 teams); several teams can go at once, rotating counterclockwise.",
       },
       {
+        name: "5-on-5 vs. Zone — First Game to 7, No Dribbling",
+        time: "~10 min",
+        desc: "5-on-5 against a zone defense under game conditions, practicing the two set plays against zone — <a class=\"btn-link\" href=\"play.html?id=rot-vs-zone\">Rot (vs. Zone) →</a> <a class=\"btn-link\" href=\"play.html?id=wave-vs-zone\">Wave (vs. 2-3 Zone) →</a>. The first game is played to 7 points with no dribbling allowed — the ball moves by passing only.",
+      },
+      {
         name: "5-on-5 vs. Zone — Rot and Wave, Game Conditions",
-        time: "35 min",
-        desc: "5-on-5 against a zone defense under game conditions, practicing the two set plays against zone — <a class=\"btn-link\" href=\"play.html?id=rot-vs-zone\">Rot (vs. Zone) →</a> <a class=\"btn-link\" href=\"play.html?id=wave-vs-zone\">Wave (vs. 2-3 Zone) →</a>. Keep score, play at game speed and with game intensity, and run Rot and Wave in every half-court possession.",
+        time: "~25 min",
+        desc: "The remaining games, again against a zone defense, under game conditions: keep score, play at game speed and with game intensity, and run Rot and Wave in every half-court possession.",
       },
     ],
   },
