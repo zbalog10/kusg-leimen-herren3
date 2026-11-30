@@ -899,6 +899,31 @@ const TRAINING_PLANS = [
       },
     ],
   },
+  {
+    id: "week13-rot-start-easy",
+    title: "Session 27 — Easy Session: Rot Start Drill, 7 Position Shooting, Free Play",
+    date: "2026-12-07",
+    time: "18:30",
+    location: "Fritz-Zugck-Halle, Leimen",
+    category: "Offense",
+    duration: "90 min",
+    objective: "An easy, low-intensity session. Open with the standard offensive system walk-through, then warm up with the Rot Start Drill and stretching. The main part is the 7 position shooting game, and the rest of the session is free play.",
+    walkthrough: { name: "Offensive System Walk-Through", time: "10 min", desc: "Low intensity, no conditioning focus. Review basic spacing, player positions, first option/first action, key cuts and screens, and transition into the half-court offense. 2–3 repetitions each side without defense." },
+    warmup: "10 min Rot Start Drill — three players start in the initial position of Rot on the right side: 1 in the slot with the ball, 2 at 45° and 3 at the high post. 1 passes to 2 and runs to the low post, 2 passes to 3, and 3 passes to 1 with a bounce pass (the high-low pass), and 1 finishes close to the rim. Then rotate: 1 goes to 3's spot, 3 to 2's spot, and 2 to 1's spot. About 5 minutes on the right side and 5 on the left. Then 5 min individual stretching to close out the warm-up. Full breakdown and video: <a class=\"btn-link\" href=\"drill.html?id=rot-start\">Rot Start Drill →</a>",
+    drills: [
+      {
+        name: "7 Position Shooting",
+        time: "15 min",
+        drillRef: "seven-position-shooting",
+        desc: "Two teams shoot at the same basket, each needing 20 points from each of 7 spots (mid-range baseline, 45° and elbow on both sides, plus one free three-point spot). Made shot 2 points, put-back before the ball touches the floor 1 point, rebound-and-put-back after a make 3 points. Teams swap sides after every set.",
+      },
+      {
+        name: "Free Play",
+        time: "50 min",
+        desc: "Free 5-on-5 (or whatever the group feels like) until the end of the training — relaxed, no restrictions.",
+      },
+    ],
+  },
 ];
 
 // Full-season league fixture list, finalized (as of 15.09.2026) and sourced
