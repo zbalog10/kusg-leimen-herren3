@@ -939,7 +939,7 @@ const GAME_SCHEDULE = [
   { matchday: 5, date: "2026-11-08", time: "14:00", home: false, opponent: "TSG Wiesloch 3", venue: "Helmut-Will-Halle", result: { us: 53, them: 88 } },
   { matchday: 6, date: "2026-11-14", time: "18:00", home: true, opponent: "TV Sinsheim 3 / TSV Baden Östringen", venue: "Sportpark Leimen", result: { us: 20, them: 0 } },
   { matchday: 7, date: "2026-11-21", time: "20:00", home: false, opponent: "SG Heidelberg/Kirchheim 3", venue: "Sportzentrum Süd - Neue Halle", result: { us: 43, them: 45 } },
-  { matchday: 8, date: "2026-11-28", time: "18:00", home: true, opponent: "BAC Hockenheim 2", venue: "Sportpark Leimen" },
+  { matchday: 8, date: "2026-11-28", time: "16:00", home: true, opponent: "BAC Hockenheim 2", venue: "Sportpark Leimen", result: { us: 60, them: 54 } },
   { matchday: 12, date: "2027-01-30", time: "18:00", home: true, opponent: "SV 98/07 Seckenheim", venue: "Sportpark Leimen" },
   { matchday: 14, date: "2027-02-28", time: "17:00", home: true, opponent: "TSG Wiesloch 3", venue: "Sportpark Leimen" },
   { matchday: 15, date: "2027-03-06", time: "18:30", home: false, opponent: "TV Sinsheim 3 / TSV Baden Östringen", venue: "Kraichgau-Realschule" },
@@ -4785,7 +4785,9 @@ const DRILLS = [
 // score the team supplied, because the league had not entered the individual
 // stats yet. Matchday 7 (SG Heidelberg/Kirchheim 3, 21.11., 43:45) comes from
 // the official game report (running score: points, threes and free throws per
-// player; the 20:0 forfeit win on matchday 6 has no player stats). `scorers` are the players who have played and scored this season,
+// player; the 20:0 forfeit win on matchday 6 has no player stats). Matchday 8
+// (BAC Hockenheim 2, 28.11., 60:54) is the difference between the league's
+// current "Beste Werfer" lists and the totals above, which add up to the 60 points. `scorers` are the players who have played and scored this season,
 // ranked by points (ties: by average, then name). The league withholds one
 // player's name in its lists — Ishak Haïne, confirmed by the team; he is the
 // unnamed "Player" #11 in the box score. `members` are the rest of the squad,
@@ -4795,27 +4797,27 @@ const PLAYER_STATS = {
   season: "2026/2027",
   league: "BBW1 Kreisliga B1 Männer (Senioren Rhein/Neckar)",
   team: "KuSG Leimen 3",
-  standDate: "2026-11-22",
+  standDate: "2026-11-30",
   source: "https://www.basketball-bund.net/statistik.do?reqCode=statBesteWerfer&liga_id=52666",
   scorers: [
-    { rank: 1, lastName: "Baglaroglu", firstName: "Faruk", points: 25, games: 3, average: 8.3, threes: 3, threesAverage: 1.0, ftMade: 2, ftAttempted: 5 },
-    { rank: 2, lastName: "Haïne", firstName: "Ishak", points: 25, games: 3, average: 8.3, threes: 1, threesAverage: 0.3, ftMade: 2, ftAttempted: 8, newcomer: true },
-    { rank: 3, lastName: "Neureither", firstName: "Lasse", points: 21, games: 3, average: 7.0, threes: 2, threesAverage: 0.7, ftMade: 5, ftAttempted: 9 },
-    { rank: 4, lastName: "Köhler", firstName: "Jannik", points: 19, games: 1, average: 19.0, threes: 5, threesAverage: 5.0, ftMade: 0, ftAttempted: 2 },
-    { rank: 5, lastName: "Blättel", firstName: "Oliver", points: 18, games: 3, average: 6.0, threes: 0, threesAverage: 0.0, ftMade: 0, ftAttempted: 0 },
-    { rank: 6, lastName: "Rupp", firstName: "Benjamin", points: 12, games: 1, average: 12.0, threes: 0, threesAverage: 0.0, ftMade: 0, ftAttempted: 6, newcomer: true },
-    { rank: 7, lastName: "Kühnau", firstName: "René", points: 11, games: 3, average: 3.7, threes: 0, threesAverage: 0.0, ftMade: 1, ftAttempted: 6 },
-    { rank: 8, lastName: "Velarde", firstName: "James Andrew", points: 8, games: 1, average: 8.0, threes: 2, threesAverage: 2.0, ftMade: 0, ftAttempted: 0 },
-    { rank: 9, lastName: "Merten", firstName: "Thomas", points: 8, games: 2, average: 4.0, threes: 1, threesAverage: 0.5, ftMade: 1, ftAttempted: 2 },
-    { rank: 10, lastName: "Balog", firstName: "Zoltan", points: 8, games: 2, average: 4.0, threes: 2, threesAverage: 1.0, ftMade: 0, ftAttempted: 0 },
-    { rank: 11, lastName: "Tshiang", firstName: "Luciano", points: 7, games: 1, average: 7.0, threes: 1, threesAverage: 1.0, ftMade: 0, ftAttempted: 0 },
-    { rank: 12, lastName: "Balog", firstName: "Adam", points: 2, games: 3, average: 0.7, threes: 0, threesAverage: 0.0, ftMade: 0, ftAttempted: 0 },
+    { rank: 1, lastName: "Haïne", firstName: "Ishak", points: 37, games: 4, average: 9.2, threes: 1, threesAverage: 0.2, ftMade: 2, ftAttempted: 10, newcomer: true },
+    { rank: 2, lastName: "Neureither", firstName: "Lasse", points: 34, games: 4, average: 8.5, threes: 2, threesAverage: 0.5, ftMade: 8, ftAttempted: 13 },
+    { rank: 3, lastName: "Blättel", firstName: "Oliver", points: 30, games: 4, average: 7.5, threes: 0, threesAverage: 0.0, ftMade: 2, ftAttempted: 4 },
+    { rank: 4, lastName: "Baglaroglu", firstName: "Faruk", points: 29, games: 4, average: 7.2, threes: 3, threesAverage: 0.8, ftMade: 2, ftAttempted: 5 },
+    { rank: 5, lastName: "Köhler", firstName: "Jannik", points: 19, games: 1, average: 19.0, threes: 5, threesAverage: 5.0, ftMade: 0, ftAttempted: 2 },
+    { rank: 6, lastName: "Kühnau", firstName: "René", points: 19, games: 4, average: 4.8, threes: 0, threesAverage: 0.0, ftMade: 1, ftAttempted: 6 },
+    { rank: 7, lastName: "Rupp", firstName: "Benjamin", points: 12, games: 1, average: 12.0, threes: 0, threesAverage: 0.0, ftMade: 0, ftAttempted: 6, newcomer: true },
+    { rank: 8, lastName: "Balog", firstName: "Zoltan", points: 11, games: 3, average: 3.7, threes: 3, threesAverage: 1.0, ftMade: 0, ftAttempted: 0 },
+    { rank: 9, lastName: "Tshiang", firstName: "Luciano", points: 10, games: 2, average: 5.0, threes: 1, threesAverage: 0.5, ftMade: 1, ftAttempted: 2 },
+    { rank: 10, lastName: "Velarde", firstName: "James Andrew", points: 8, games: 1, average: 8.0, threes: 2, threesAverage: 2.0, ftMade: 0, ftAttempted: 0 },
+    { rank: 11, lastName: "Merten", firstName: "Thomas", points: 8, games: 3, average: 2.7, threes: 1, threesAverage: 0.3, ftMade: 1, ftAttempted: 2 },
+    { rank: 12, lastName: "Rieger", firstName: "Lukas", points: 3, games: 2, average: 1.5, threes: 1, threesAverage: 0.5, ftMade: 0, ftAttempted: 0 },
+    { rank: 13, lastName: "Großmann", firstName: "Rafael", points: 2, games: 1, average: 2.0, threes: 0, threesAverage: 0.0, ftMade: 0, ftAttempted: 0, newcomer: true },
+    { rank: 14, lastName: "Balog", firstName: "Adam", points: 2, games: 4, average: 0.5, threes: 0, threesAverage: 0.0, ftMade: 0, ftAttempted: 0 },
   ],
   members: [
     { lastName: "Hauck", firstName: "Axel" },
-    { lastName: "Rieger", firstName: "Lukas" },
     { lastName: "Efimov", firstName: "Elijas", newcomer: true },
-    { lastName: "Großmann", firstName: "Rafael", newcomer: true },
     { lastName: "Noman", firstName: "Danyel", newcomer: true },
     { lastName: "Petrovskiy", firstName: "Stanislav", newcomer: true },
     { lastName: "Schmidt", firstName: "Constantin", newcomer: true },
@@ -4826,14 +4828,14 @@ const PLAYER_STATS = {
 // basketball-bund.net. `us: true` highlights KuSG Leimen 3.
 const LEAGUE_TABLE = {
   league: "BBW1 Kreisliga B1 Männer (Senioren Rhein/Neckar)",
-  standDate: "2026-11-22",
+  standDate: "2026-11-30",
   source: "https://www.basketball-bund.net/index.jsp?Action=102&liga_id=52666",
   rows: [
-    { rank: 1, team: "SG Heidelberg/Kirchheim 3", games: 4, wins: 3, losses: 1, points: 6, scored: 245, conceded: 159, diff: 86 },
-    { rank: 2, team: "TSG Wiesloch 3", games: 2, wins: 2, losses: 0, points: 4, scored: 166, conceded: 103, diff: 63 },
-    { rank: 3, team: "BAC Hockenheim 2", games: 4, wins: 2, losses: 2, points: 4, scored: 253, conceded: 220, diff: 33 },
-    { rank: 4, team: "KuSG Leimen 3", games: 4, wins: 2, losses: 2, points: 4, scored: 184, conceded: 183, diff: 1, us: true },
+    { rank: 1, team: "TSG Wiesloch 3", games: 3, wins: 3, losses: 0, points: 6, scored: 274, conceded: 133, diff: 141 },
+    { rank: 2, team: "SG Heidelberg/Kirchheim 3", games: 4, wins: 3, losses: 1, points: 6, scored: 245, conceded: 159, diff: 86 },
+    { rank: 3, team: "KuSG Leimen 3", games: 5, wins: 3, losses: 2, points: 6, scored: 244, conceded: 237, diff: 7, us: true },
+    { rank: 4, team: "BAC Hockenheim 2", games: 5, wins: 2, losses: 3, points: 4, scored: 307, conceded: 280, diff: 27 },
     { rank: 5, team: "SV 98/07 Seckenheim", games: 3, wins: 1, losses: 2, points: 2, scored: 150, conceded: 207, diff: -57 },
-    { rank: 6, team: "TV Sinsheim 3 / TSV Baden Östringen", games: 3, wins: 0, losses: 3, points: -1, scored: 65, conceded: 191, diff: -126 },
+    { rank: 6, team: "TV Sinsheim 3 / TSV Baden Östringen", games: 4, wins: 0, losses: 4, points: -1, scored: 95, conceded: 299, diff: -204 },
   ],
 };
