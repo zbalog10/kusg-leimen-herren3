@@ -902,7 +902,7 @@ const TRAINING_PLANS = [
   {
     id: "week13-rot-start-easy",
     title: "Session 27 — Easy Session: Rot Start Drill, 7 Position Shooting, Free Play",
-    date: "2026-12-07",
+    date: "2026-11-30",
     time: "18:30",
     location: "Fritz-Zugck-Halle, Leimen",
     category: "Offense",
