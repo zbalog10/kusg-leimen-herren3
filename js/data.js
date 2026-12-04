@@ -1025,7 +1025,7 @@ const TRAINING_PLANS = [
         name: "Double Trouble — Trapping with an Extra Defender",
         time: "10 min",
         drillRef: "double-trouble",
-        desc: "Half-court 3-on-4: the extra defender traps the ball handler while the others read the next pass. Offense scores 2 points per basket, defense 2 points per stop, first to 6 wins; then switch. Run one game on each half court if numbers allow. The trap must not foul — keep the hands up and take away the easy pass.",
+        desc: "Half-court 3-on-4: the extra defender traps the ball handler while the others read the next pass. The offense moves freely (pass, cut, screen, dribble); every possession starts at the top. Offense scores 2 points per basket, defense 2 points per stop (steal, turnover or defensive rebound), first to 6 wins; then switch. Run one game on each half court if numbers allow. The trap must not foul — keep the hands up and take away the easy pass.",
       },
       {
         name: "Rebounding Battle",
@@ -4766,8 +4766,13 @@ const DRILLS = [
     objective: "Put pressure on the ball so the defense learns to create turnovers and the offense learns to move the ball quickly to avoid pressure.",
     setup: "One half court (two sets can run at once). The defense outnumbers the offense by one; the extra defender can double-team and trap the ball handler.",
     steps: [
-      "The first team to six points wins. Each basket by the offense is worth two points; the defense gets two points for each defensive stop.",
-      "After a predetermined number of turnovers, points or stops, offense and defense switch so everyone plays both.",
+      "Every possession starts with the ball at the top of the key: three attackers (one at the top, one on each wing) against four defenders, two of them on the ball side of the top.",
+      "The offense moves freely anywhere in the half court: pass, cut, relocate, screen and dribble under normal rules. The half-court line and the sidelines are out of bounds.",
+      "The defense is also free: the extra defender double-teams the ball, and when the ball is passed out the four rotate so that the nearest two take the new ball handler or protect the basket.",
+      "A basket is worth two points for the offense.",
+      "A defensive stop is worth two points for the defense: steal, forced turnover (including a 5-second held ball or going out of bounds) or defensive rebound. After an offensive rebound, play continues.",
+      "After a defensive foul, or if the defense knocks the ball out of bounds, restart at the top with no points.",
+      "The first team to six points wins. Then offense and defense switch so everyone plays both (with seven players, one defender steps out and rotates in).",
     ],
     coachingPoints: [
       "Put pressure on the ball handler.",
@@ -4778,6 +4783,8 @@ const DRILLS = [
     variations: [
       { name: "Both courts", desc: "If run on both halves, all four teams compete to six points, not just the two on each half." },
       { name: "Extra defender", desc: "If the offense succeeds too often, add another defender." },
+      { name: "No dribble", desc: "The offense may not dribble, so players without the ball must keep cutting to give the trapped player a passing option." },
+      { name: "Limited dribble", desc: "One or two dribbles per catch: enough to escape or attack, not enough to hold the ball." },
     ],
   },
   {
