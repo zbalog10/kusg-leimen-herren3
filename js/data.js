@@ -1004,6 +1004,25 @@ const TRAINING_PLANS = [
     ],
   },
   {
+    id: "week16-free-play",
+    title: "Session 30 — Banana Cut, Elbow Shooting, Free Play",
+    date: "2026-12-21",
+    time: "18:30",
+    location: "Fritz-Zugck-Halle, Leimen",
+    category: "Offense",
+    duration: "90 min",
+    objective: "A free play session. Open with the standard offensive system walk-through, warm up with Banana Cut, elbow shooting and stretching, and then play 5-on-5 until the end of the training.",
+    walkthrough: { name: "Offensive System Walk-Through", time: "10 min", desc: "Low intensity, no conditioning focus. Review basic spacing, player positions, first option/first action, key cuts and screens, and transition into the half-court offense. 2–3 repetitions each side without defense." },
+    warmup: "10 min Banana Cut — half-court passing, curved cuts and layup finish with four lines in the corners and on the half-court line: 1 passes to 2 and runs an arch toward 3's line, 2 runs an arch toward 4's line, 3 cuts to the basket for the layup and 4 rebounds and passes to the next player in line 1. Every player rotates to a new line. Keep going until the team makes 1.5× as many consecutive layups as there are players (a miss resets the streak), then run it in the other direction. Then 10 min Elbow Shooting — two lines at the baseline, one ball per line, offset by one player: cutters run elbow-to-elbow, catch a pass in stride, shoot a mid-range jumper, rebound their own shot and feed the opposite line, with a team score of +1 make / -1 miss to a target of 10. Then 5 min individual stretching to close out the warm-up. Full breakdowns: <a class=\"btn-link\" href=\"drill.html?id=banana-cut\">Banana Cut →</a> <a class=\"btn-link\" href=\"drill.html?id=elbow-shooting\">Elbow Shooting →</a>",
+    drills: [
+      {
+        name: "Free 5-on-5",
+        time: "55 min",
+        desc: "5-on-5 until the end of the training.",
+      },
+    ],
+  },
+  {
     id: "cancelled-2026-12-23",
     title: "Training Cancelled — School Holiday (Wed 23.12)",
     date: "2026-12-23",
