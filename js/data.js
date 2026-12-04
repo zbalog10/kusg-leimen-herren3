@@ -969,13 +969,13 @@ const TRAINING_PLANS = [
   },
   {
     id: "week14-oregon-reads-rotation",
-    title: "Session 29 — Oregon Drill, 5×2 Free Throws, Run and Gun, 3-on-3 Reads & Rotation",
+    title: "Session 29 — Oregon Drill, 5×2 Free Throws, Run and Gun, 3-on-3 Reads & Rotation, Set Plays",
     date: "2026-12-09",
     time: "18:30",
     location: "Fritz-Zugck-Halle, Leimen",
     category: "Offense",
-    duration: "75 min so far",
-    objective: "Open with the standard offensive system walk-through, then warm up with the Oregon Drill and stretching. The main part is the 5×2 free throw challenge, Run and Gun, and a 3-on-3 that combines the drive reads with the defensive rotation. The last 15 minutes are still to be planned.",
+    duration: "90 min",
+    objective: "Open with the standard offensive system walk-through, then warm up with the Oregon Drill and stretching. The main part is the 5×2 free throw challenge, Run and Gun, and a 3-on-3 that combines the drive reads with the defensive rotation. The session closes with 15 minutes of 5-on-5 practicing the set plays.",
     walkthrough: { name: "Offensive System Walk-Through", time: "10 min", desc: "Low intensity, no conditioning focus. Review basic spacing, player positions, first option/first action, key cuts and screens, and transition into the half-court offense. 2–3 repetitions each side without defense." },
     warmup: "10 min Oregon Drill — continuous 3-player zigzag passing relay around the half-court perimeter (baseline, sideline, half-court line, sideline), finishing with a feed to a cutter for the layup. Every pass is immediately followed by a run. Run it in both directions, and keep going until the team makes 1.5× as many layups in a row as there are players. Then 5 min individual stretching to close out the warm-up. Full breakdown and video: <a class=\"btn-link\" href=\"drill.html?id=oregon-drill\">Oregon Drill →</a>",
     drills: [
@@ -995,6 +995,11 @@ const TRAINING_PLANS = [
         name: "3-on-3 Drive Reads with Defensive Rotation",
         time: "20 min",
         desc: "The two 3-on-3 drills in one. Alignment: O1 at the right 45°, O2 at the left 45° and O3 in the left corner, each with a defender; D2 denies O2 and D3 plays help side. O1 stands behind D1 and touches his back with the ball; the play starts when O1 removes the ball. Offense reads the drive: if O1 attacks the middle, O3 cuts through the baseline to the other side; if O1 goes baseline, O2 cuts to the high post and O3 lifts to 45° (safety and spot-up). Defense plays the rotation: D3 comes over to stop the ball, D2 and D1 rotate on the drive to take away the passes, and the beaten defender sprints to pick up the next pass — talk loudly. Then free play until the offense scores or the defense gets the ball; offense and defense switch, and after a foul the play resets. Once both teams have had a possession on offense, rotate positions: 1 to 3, 3 to 2, 2 to 1. <a class=\"btn-link\" href=\"drill.html?id=three-on-three-reads\">3-on-3 Drive Reads →</a> <a class=\"btn-link\" href=\"drill.html?id=three-on-three-rotation\">3-on-3 Defensive Rotation →</a>",
+      },
+      {
+        name: "5-on-5 — Set Plays Only",
+        time: "15 min",
+        desc: "5-on-5 with a strict restriction: the offense may only play the set plays. Run them at game speed and rotate through the plays. <a class=\"btn-link\" href=\"plays.html\">Set Plays →</a>",
       },
     ],
   },
